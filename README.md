@@ -1,56 +1,74 @@
-<div align="center">
-
-# `> whoami`
-# Iago Xavier de Medeiros
-
-**Estudante de Ciência da Computação | Cibersegurança & Dados**
-
-![Status](https://img.shields.io/badge/status-aprendendo_e_construindo-4fd1c5?style=for-the-badge&labelColor=0a1322)
-
-</div>
-
+<h1 align="center">Iago Xavier de Medeiros</h1>
+ 
+<p align="center">
+  <b>Estudante de Ciência da Computação | Cibersegurança e Dados</b>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/foco-ciberseguran%C3%A7a-ffb84d?style=for-the-badge&labelColor=0a1322" alt="Foco: cibersegurança">
+  <img src="https://img.shields.io/badge/status-aprendendo-4fd1c5?style=for-the-badge&labelColor=0a1322" alt="Status: aprendendo">
+</p>
 ---
-
-## 👤 Sobre mim
-
+ 
+## Terminal
+ 
+```
+iago@cesar:~$ whoami
+Iago Xavier de Medeiros
+ 
+iago@cesar:~$ cat curso.txt
+Ciência da Computação, 1º período
+ 
+iago@cesar:~$ cat interesses.txt
+cibersegurança | dados
+ 
+iago@cesar:~$ cat idiomas.txt
+português (nativo) | inglês (fluente) | espanhol (intermediário)
+```
+ 
+## Sobre mim
+ 
 Sou estudante do 1º período de **Ciência da Computação** e quero construir minha carreira em **cibersegurança** e **análise de dados**. Gosto de entender como os sistemas funcionam para aprender também como protegê-los.
-
-## 🎯 Áreas de interesse
-
-- 🔐 Cibersegurança
-- 📊 Dados e análise
-- ♿ Tecnologia acessível e inclusiva
-
-## 🧰 Toolbox
-
-![Python](https://img.shields.io/badge/Python-0a1322?style=for-the-badge&logo=python&logoColor=4fd1c5)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a1322?style=for-the-badge&logo=javascript&logoColor=4fd1c5)
-![HTML5](https://img.shields.io/badge/HTML5-0a1322?style=for-the-badge&logo=html5&logoColor=4fd1c5)
-![CSS3](https://img.shields.io/badge/CSS3-0a1322?style=for-the-badge&logo=css3&logoColor=4fd1c5)
-![Git](https://img.shields.io/badge/Git-0a1322?style=for-the-badge&logo=git&logoColor=4fd1c5)
-![GitHub](https://img.shields.io/badge/GitHub-0a1322?style=for-the-badge&logo=github&logoColor=4fd1c5)
-
-## 🚀 Projeto em destaque
-
-**Mapa tátil com audiodescrição:** um mapa acessível com botões de texturas distintas, áudio em vários idiomas por fones (sem celular e sem QR Code) e sensor de proximidade que guia o usuário.
-
-## 🌍 Idiomas
-
+ 
+## Áreas de interesse
+ 
+- 🔐 **Cibersegurança:** proteger sistemas, redes e dados
+- 📊 **Dados:** coletar, organizar e analisar informação
+## Princípios que guiam meus estudos
+ 
+A base da segurança da informação é a **tríade CIA**:
+ 
+| Princípio | Ideia |
+|---|---|
+| **Confidencialidade** | Só quem tem permissão acessa a informação |
+| **Integridade** | A informação não é alterada de forma indevida |
+| **Disponibilidade** | O sistema e os dados estão acessíveis quando necessário |
+ 
+## Toolbox
+ 
+<p>
+  <img src="https://img.shields.io/badge/Python-0a1322?style=for-the-badge&logo=python&logoColor=4fd1c5" alt="Python">
+  <img src="https://img.shields.io/badge/R-0a1322?style=for-the-badge&logo=r&logoColor=4fd1c5" alt="R">
+  <img src="https://img.shields.io/badge/SQL-0a1322?style=for-the-badge&logo=mysql&logoColor=4fd1c5" alt="SQL">
+  <img src="https://img.shields.io/badge/JavaScript-0a1322?style=for-the-badge&logo=javascript&logoColor=4fd1c5" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-0a1322?style=for-the-badge&logo=html5&logoColor=4fd1c5" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0a1322?style=for-the-badge&logo=css3&logoColor=4fd1c5" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-0a1322?style=for-the-badge&logo=git&logoColor=4fd1c5" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-0a1322?style=for-the-badge&logo=github&logoColor=4fd1c5" alt="GitHub">
+</p>
+## Idiomas
+ 
 | Idioma | Nível |
 |---|---|
 | Português | Nativo |
 | Inglês | Fluente |
 | Espanhol | Intermediário |
-
-## 📫 Contato
-
+ 
+## Contato
+ 
 - 📧 E-mail: [iagoxmedeiros@gmail.com](mailto:iagoxmedeiros@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/iagoxmedeiros](https://www.linkedin.com/in/iagoxmedeiros)
-
 ---
-
-<div align="center">
-
-`> aprendendo todo dia 🔒`
-
-</div>
+ 
+<p align="center"><code>[ OK ] conexão segura estabelecida</code></p>
+ 
+ 
