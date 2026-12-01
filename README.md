@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./banner.gif" alt="Código se transformando no nome Iago Medeiros" width="100%">
+  <img src="./banner.gif" alt="Código se transformando no nome Iago Xavier de Medeiros" width="100%">
 </p>
-
-<h1 align="center">Iago Xavier de Medeiros</h1>
 
 <p align="center">
   <b>Estudante de Ciência da Computação | Cibersegurança e Dados</b>
