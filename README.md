@@ -35,7 +35,14 @@ português (nativo) | inglês (fluente) | espanhol (intermediário)
 
 ## Sobre mim
 
-Sou estudante do 1º período de **Ciência da Computação** e quero construir minha carreira em **cibersegurança** e **análise de dados**. Gosto de entender como os sistemas funcionam para aprender também como protegê-los.
+Sou estudante do 1º período de **Ciência da Computação** e quero construir minha carreira em **cibersegurança** e **análise de dados**.
+
+Sempre gostei de filmes com hackers e me perguntava se existia alguma forma de se defender deles. Essa curiosidade virou meu interesse por cibersegurança. Ao mesmo tempo, sempre fui ligado em dados estatísticos, e foi assim que me aproximei da área de dados.
+
+## Fora do código
+
+- ⚽ Futebol e 🏎️ Fórmula 1: quem sabe um dia, trabalhar em uma equipe de F1 com tecnologia
+- 🌍 Já viajei pelo mundo e adoro aprender novas línguas
 
 ## Áreas de interesse
 
